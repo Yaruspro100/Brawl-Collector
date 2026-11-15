@@ -27,7 +27,7 @@ app.get('/player/:tag', async (req, res) => {
     cache.set(tag, { data, expires: now + 2 * 60 * 1000 });
     res.json(data);
   } catch {
-    res.status(404).json({ error: 'Игрок не найден' });
+    res.status(404).json({ error: 'Player not found' });
   }
 });
 

@@ -16,10 +16,6 @@ function Header(props) {
   return (
     <>
       <header className="header">
-        <a href="#">
-          <img src="/favicon.svg" alt="logo" width="40" height="40" />
-          <h1>Brawl Collector</h1>
-        </a>
         <form onSubmit={handleSubmit}>
           <input
             value={tag}

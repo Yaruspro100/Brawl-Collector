@@ -40,4 +40,5 @@
 
     /* Шрифты */
     --font-body: 'Inter', system-ui, sans-serif;
+    --font-italic: 'PlayfairDisplay';
 }
