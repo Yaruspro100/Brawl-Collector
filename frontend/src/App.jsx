@@ -1,7 +1,7 @@
 import './App.css'
-//import { useState } from 'react';
-//import Header from './components/Header';
-//import PlayerCard from './components/PlayerCard';
+import { useState } from 'react';
+import PlayerSearch from './components/PlayerSearch.jsx';
+import PlayerCard from './components/PlayerCard';
 import { Routes, Route, NavLink } from "react-router-dom";
 import { House, User, Users, Swords } from 'lucide-react'
 
@@ -14,8 +14,15 @@ function Home() {
 }
 
 function Profile() {
+
+  const [player, setPlayer] = useState(null);
+
   return (
     <>
+      <main className="profile">
+        <PlayerSearch onPlayerLoader={setPlayer} />
+        <PlayerCard player={player} />
+      </main>
     </>
   )
 }
@@ -35,9 +42,6 @@ function Brawlers() {
 }
 
 function App() {
-
-  //const [player, setPlayer] = useState(null);
-
   return (
     <>
       <div className="sidebar">

@@ -1,6 +1,7 @@
 import { useState } from "react";
+import { Search } from 'lucide-react'
 
-function Header(props) {
+function PlayerSearch(props) {
 
   const { onPlayerLoader } = props;
 
@@ -15,19 +16,19 @@ function Header(props) {
 
   return (
     <>
-      <header className="header">
-        <form onSubmit={handleSubmit}>
+      <div className="player-search">
+        <form onSubmit={handleSubmit} className="search-field">
           <input
             value={tag}
             onChange={(e) => setTag(e.target.value)}
             type="text"
             placeholder="Write your tag..."
           />
-          <button type="submit">Submit</button>
+          <button type="submit"><Search /></button>
         </form>
-      </header>
+      </div>
     </>
   )
 }
 
-export default Header;
+export default PlayerSearch;

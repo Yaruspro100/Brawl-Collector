@@ -10,7 +10,7 @@ function PlayerCard(props) {
 
   return (
     <>
-      <div className="player-header">
+      <div className="player-card">
         <img className="player-icon" src={player.iconUrl} alt={player.name} />
         <h2 className="player-nickname">{player.name}</h2>
         <button className="player-tag">{player.tag}</button>

@@ -2,19 +2,9 @@
     display: flex;
 }
 
-.player-header {
-    padding: var(--sm);
-    width: 60%;
-    display: flex;
-    justify-content: center;
-    justify-self: center;
-    align-items: center;
-    gap: var(--sm);
-}
-
 .player-icon {
-    width: var(--xl);
-    height: var(--xl);
+    width: var(--xxl);
+    height: var(--xxl);
 }
 
 .trophies-icon {
@@ -100,4 +90,53 @@
     flex: 1;
     display: flex;
     justify-content: center;
+}
+
+.profile {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--md);
+    padding: var(--md);
+}
+
+.player-card {
+    padding: var(--sm);
+    display: flex;
+    align-items: center;
+    gap: var(--sm);
+}
+
+.player-search {
+    border: 1px solid var(--color-primary-bg);
+}
+
+.player-search input {
+    padding: 0;
+    color: var(--color-text);
+    background-color: var(--color-bg);
+    caret-color: var(--color-text);
+    border: none;
+    outline: none;
+}
+
+.player-search input::placeholder {
+    color: var(--color-text);
+}
+
+.search-field {
+    height: var(--xl);
+    padding: 0 var(--md);
+    display: flex;
+}
+
+.player-search button{
+    color: var(--color-text);
+    border: none;
+    background-color: var(--color-bg);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    padding: 0;
 }
