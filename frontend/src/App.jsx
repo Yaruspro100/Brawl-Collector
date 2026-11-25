@@ -2,7 +2,7 @@ import './App.css'
 import { useState } from 'react';
 import PlayerSearch from './components/PlayerSearch.jsx';
 import PlayerCard from './components/PlayerCard';
-import { Routes, Route, NavLink } from "react-router-dom";
+import { Routes, Route, NavLink, Navigate } from "react-router-dom";
 import { House, User, Users, Swords } from 'lucide-react'
 
 function Home() {
@@ -41,6 +41,17 @@ function Brawlers() {
   )
 }
 
+function NotFound() {
+  return (
+    <>
+      <main className="error-page">
+        <div className="big-404">404</div>
+        <h2>Sorry! We cannot found this page</h2>
+      </main>
+    </>
+  )
+}
+
 function App() {
   return (
     <>
@@ -65,6 +76,8 @@ function App() {
         <Route path="/profile" element={<Profile />} />
         <Route path="/clubs" element={<Clubs />} />
         <Route path="/brawlers" element={<Brawlers />} />
+        <Route path="/404" element={<NotFound />} />
+        <Route path="*" element={<Navigate to="/404" replace />} />
       </Routes>
     </>
   )
