@@ -1,4 +1,9 @@
-import './App.css'
+import './styles/layout.css';
+import './styles/home.css';
+import './styles/profile.css';
+import './styles/player-card.css';
+import './styles/player-search.css';
+import './styles/error-page.css';
 import { useState } from 'react';
 import PlayerSearch from './components/PlayerSearch.jsx';
 import PlayerCard from './components/PlayerCard';

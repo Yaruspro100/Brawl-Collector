@@ -1,0 +1,9 @@
+.home {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.slogan {
+    font-family: var(--font-italic);
+}

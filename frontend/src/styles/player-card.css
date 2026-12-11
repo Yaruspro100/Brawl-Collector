@@ -1,0 +1,37 @@
+.player-card {
+    padding: var(--sm);
+}
+
+.player-main-stats {
+    display: flex;
+    align-items: center;
+    gap: var(--sm);
+}
+
+.player-icon {
+    width: var(--xxl);
+    height: var(--xxl);
+}
+
+.player-tag {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: inherit;
+}
+
+.trophies-icon {
+    width: var(--l);
+    height: var(--l);
+    object-fit: contain;
+}
+
+.trophies-amount {
+    color: var(--color-gold);
+}
+
+.player-leveling {
+    display: flex;
+    align-items: center;
+    gap: var(--sm);
+}
