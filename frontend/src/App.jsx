@@ -4,7 +4,7 @@ import './styles/profile.css';
 import './styles/player-card.css';
 import './styles/player-search.css';
 import './styles/error-page.css';
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import PlayerSearch from './components/PlayerSearch.jsx';
 import PlayerCard from './components/PlayerCard';
 import { Routes, Route, NavLink, Navigate } from "react-router-dom";
@@ -21,12 +21,30 @@ function Home() {
 function Profile() {
 
   const [player, setPlayer] = useState(null);
+  const [brawlers, setBrawlers] = useState(null);
+
+  useEffect(() => {
+    async function loadBrawlers() {
+      try {
+        const res = await fetch('/brawlers');
+        if (!res.ok) {
+          setBrawlers(null);
+          return;
+        }
+        const data = await res.json();
+        setBrawlers(data);
+      } catch {
+        setBrawlers(null);
+      }
+    }
+    loadBrawlers();
+  }, []);
 
   return (
     <>
       <main className="profile">
         <PlayerSearch onPlayerLoader={setPlayer} />
-        <PlayerCard player={player} />
+        <PlayerCard player={player} brawlers={brawlers} />
       </main>
     </>
   )

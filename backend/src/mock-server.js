@@ -17,8 +17,19 @@ const mockPlayer = {
   buffiesInAcc: 25,
 };
 
+app.get('/brawlers', (req, res) => {
+  res.json({
+    brawlersInGame: 111,
+    gadgetsInGame: 222,
+    starPowersInGame: 222,
+    hyperChargesInGame: 111,
+    gearsInGame: 670,
+    buffiesInGame: 99,
+  });
+});
+
 app.get('/player/:tag', async (req, res) => {
-  res.json({ ...mockPlayer, tag: `#${req.params.tag.toUpperCase()}` });
+  res.json({ ...mockPlayer, tag: `#${req.params.tag}` });
 });
 
 app.listen(3000, () => {
